@@ -16,3 +16,8 @@ cp .env.example .env   # then fill in DISCORD_TOKEN and GUILD_ID
 If `HTTPS_PROXY` is set, REST and gateway traffic are routed through that proxy automatically.
 
 Never commit `.env`. It is gitignored.
+
+## Christmas theme
+- `node rename.js christmas`: renames every channel to the names in `christmas-names.js`.
+  The first run saves the original names to `names-backup.json`.
+- `node rename.js restore`: puts the original names back.
