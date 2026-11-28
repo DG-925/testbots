@@ -21,3 +21,6 @@ Never commit `.env`. It is gitignored.
 - `node rename.js christmas`: renames every channel to the names in `christmas-names.js`.
   The first run saves the original names to `names-backup.json`.
 - `node rename.js restore`: puts the original names back.
+- `node topics.js christmas`: sets the Christmas channel topics from `christmas-topics.js`
+  (the first run saves the old topics to `topics-backup.json`).
+- `node topics.js restore`: puts the old topics back.
