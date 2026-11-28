@@ -1,0 +1,16 @@
+{
+  "name": "testbots",
+  "version": "1.0.0",
+  "description": "Discord bot that scans a server's channels",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "scan": "node scan.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "https-proxy-agent": "^7.0.6"
+  }
+}

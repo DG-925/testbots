@@ -1,0 +1,18 @@
+# testbots — Discord channel scanner
+
+A discord.js v14 bot that scans every channel (and its active threads) in a server.
+
+## Setup
+```bash
+npm install
+cp .env.example .env   # then fill in DISCORD_TOKEN and GUILD_ID
+```
+
+## Usage
+- `npm run scan`: one-shot scan. Prints the channel tree and writes `scan-<GUILD_ID>.json`.
+- `npm start`: runs the bot and registers a `/scan` slash command in the server
+  (only members with Manage Channels can use it by default; the reply is ephemeral).
+
+If `HTTPS_PROXY` is set, REST and gateway traffic are routed through that proxy automatically.
+
+Never commit `.env`. It is gitignored.
