@@ -24,3 +24,5 @@ Never commit `.env`. It is gitignored.
 - `node topics.js christmas`: sets the Christmas channel topics from `christmas-topics.js`
   (the first run saves the old topics to `topics-backup.json`).
 - `node topics.js restore`: puts the old topics back.
+- `node roles.js christmas` / `node roles.js restore`: Christmas role names from `christmas-roles.js`
+  (old names saved in `roles-backup.json`).
