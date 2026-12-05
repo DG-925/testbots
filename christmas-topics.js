@@ -1,4 +1,6 @@
 // Christmas channel topics for Yoda's Family, keyed by channel ID (text and announcement channels only).
+const CANDY = '<:candycane:1578899339433091102>'; // custom server emoji
+
 module.exports = {
   // Info
   '1337163173777772554': '🔔 Big news and server updates from the team. Turn on notifications so you don\'t miss a thing this season! 🎄',
@@ -11,15 +13,15 @@ module.exports = {
   // Community
   '1337166988069306398': '☃️ The main chat for everyone. Pull up a chair by the fire and talk about anything! 🔥',
   '1522274210569781390': '📯 Share and discuss news from around the world. Please keep it respectful. 📰',
-  '1337166964485001246': '🍬 Memes, jokes and funny stuff. Sweet as a candy cane, so keep it clean! 😂',
+  '1337166964485001246': CANDY + ' Memes, jokes and funny stuff. Sweet as a candy cane, so keep it clean! 😂',
   '1337167232337313882': '🍪 Share recipes, food pics and holiday treats. Christmas cookies especially welcome! 🥛',
   '1337168122083541013': '🎶 Share songs, playlists and what you\'re listening to. Christmas carols welcome all season! 🎵',
   '1337657063253475412': '🧝 Use bot commands here so the other channels stay tidy. The elves are ready to help! 🤖',
-  '1522427991890858024': '🍭 Daily horoscopes and star signs. See what the stars have in store for your holidays! ✨',
-  '1435347323457896488': '🍭 Show off your drawings, edits and creations. Holiday art makes the season brighter! 🎨',
+  '1522427991890858024': CANDY + ' Daily horoscopes and star signs. See what the stars have in store for your holidays! ✨',
+  '1435347323457896488': CANDY + ' Show off your drawings, edits and creations. Holiday art makes the season brighter! 🎨',
   '1354199988334366881': '💝 A cozy space just for the girls of the family. Be kind and have fun! 🎀',
   // Games
-  '1522287178468823122': '🍬 Free game deals and giveaways. Who doesn\'t love a free gift? 🎁',
+  '1522287178468823122': CANDY + ' Free game deals and giveaways. Who doesn\'t love a free gift? 🎁',
   '1337167795951108126': '🛷 Talk about games, find teammates and share your best plays. 🎮',
   '1520861314648637450': '⚔️ Catch, battle and trade with the BrawlDex bot. May your pulls be merry! 🎁',
   '1502698267211989032': '🍿 Collect movies with the MovieDex bot. Catch \'em all before the credits roll! 🎬',
